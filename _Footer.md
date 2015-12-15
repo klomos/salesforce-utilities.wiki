@@ -1,1 +1,1 @@
-Klomos.com - Cloud Mobile Solutions
+[Klomos.com](http://klomos.com) - Cloud Mobile Solutions
