@@ -26,3 +26,20 @@
 
 ## Visualforce pages do enforce FLS
 * User mode
+
+## Security Validator
+SecurityValidator is a utility to check CRUD/FLS permission for certain object or fields.
+If there is any violation to the security setting, the error will be report in ValidationResult.
+### Sample
+
+<pre>
+    public override void beforeInsert(SObject so) {
+        PermissionValidator.ValidationResult validationResult = PermissionValidator.validateCRUD('My_Object__c',
+                                                                            PermissionValidator.Permissions.P_CREATE);
+        if (validationResult.isSuccess()) {
+            System.debug('Allowed CREATE');
+        } else {
+            System.debug('Not allowed CREATE');
+        }
+    }
+</pre>
